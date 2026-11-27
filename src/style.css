@@ -519,6 +519,7 @@ body.editing-layout #touch-buttons .touch-btn { pointer-events: auto; outline: 2
 #menu-screen select { min-height:44px; }
 @media(max-height:400px) { #practice-bar { left: 22%; width: 55%; font-size:10px; } #practice-bar button,#practice-bar select { min-height:32px; padding:2px; } }
 body.touch #touch-buttons { display: grid; grid-template-columns: repeat(2,var(--control-size,64px)); gap:8px; right:max(12px,env(safe-area-inset-right)); bottom:max(12px,env(safe-area-inset-bottom)); }
+@media(min-width:600px) { body.touch #touch-buttons { grid-template-rows:var(--control-size,64px); grid-auto-columns:var(--control-size,64px); grid-auto-flow:column; grid-template-columns:unset; } }
 body.touch.left-handed #touch-buttons { right:auto; left:max(12px,env(safe-area-inset-left)); }
 body.touch.left-handed #joystick { left:auto; right:34px; }
 body.touch #btn-interact.hidden { display:none; }
