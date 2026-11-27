@@ -1332,9 +1332,9 @@ function showSwap(drop) {
   dialog.showModal();
 }
 
-function nearestChest() {
+function nearestChest(radius = IS_TOUCH ? 3.5 : 2.6) {
   let best = null,
-    bestD = 2.6;
+    bestD = radius;
   for (const c of S.world.chests) {
     if (c.opened || S.openedChests.has(c.id)) continue;
     const d = dist2d(S.me.x, S.me.z, c.x, c.z);
